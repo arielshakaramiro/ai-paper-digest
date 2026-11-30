@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-11-26
+### 📅 2026-11-30
 
-1. [Tracking Any Point with Agentic Visual Reasoning](https://arxiv.org/abs/2611.34943)
-2. [AliceAI-Foundation-80B-A3B-Base](https://arxiv.org/abs/2611.34529)
-3. [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675)
-4. [Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation](https://arxiv.org/abs/2611.34907)
-5. [TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination](https://arxiv.org/abs/2611.34762)
+1. [EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents](https://arxiv.org/abs/2611.37877)
+2. [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)
+3. [SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy](https://arxiv.org/abs/2611.37670)
+4. [Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding](https://arxiv.org/abs/2611.37943)
+5. [A Proactive Longitudinal Clinical Agent for ICU Monitoring](https://arxiv.org/abs/2611.37906)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/11/2026-11-26.md) · 🇮🇩 [Baca digest lengkap](digests/2026/11/2026-11-26.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/11/2026-11-30.md) · 🇮🇩 [Baca digest lengkap](digests/2026/11/2026-11-30.id.md)
 
-**Stats:** 36 digests · 360 papers archived · last updated 2026-11-26
+**Stats:** 37 digests · 370 papers archived · last updated 2026-11-30
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
