@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-11-30
+### 📅 2026-12-02
 
-1. [EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents](https://arxiv.org/abs/2611.37877)
-2. [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)
-3. [SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy](https://arxiv.org/abs/2611.37670)
-4. [Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding](https://arxiv.org/abs/2611.37943)
-5. [A Proactive Longitudinal Clinical Agent for ICU Monitoring](https://arxiv.org/abs/2611.37906)
+1. [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580)
+2. [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://arxiv.org/abs/2611.41879)
+3. [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)
+4. [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.41434)
+5. [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://arxiv.org/abs/2611.41695)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/11/2026-11-30.md) · 🇮🇩 [Baca digest lengkap](digests/2026/11/2026-11-30.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-02.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-02.id.md)
 
-**Stats:** 37 digests · 370 papers archived · last updated 2026-11-30
+**Stats:** 38 digests · 380 papers archived · last updated 2026-12-02
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
