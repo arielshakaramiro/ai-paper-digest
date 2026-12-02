@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-02
+### 📅 2026-12-03
 
-1. [OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory](https://arxiv.org/abs/2611.41580)
-2. [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://arxiv.org/abs/2611.41879)
-3. [RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)
-4. [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.41434)
-5. [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://arxiv.org/abs/2611.41695)
+1. [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456)
+2. [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](https://arxiv.org/abs/2612.02036)
+3. [CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search](https://arxiv.org/abs/2612.02042)
+4. [SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106)
+5. [SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents](https://arxiv.org/abs/2612.02447)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-02.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-02.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-03.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-03.id.md)
 
-**Stats:** 38 digests · 380 papers archived · last updated 2026-12-02
+**Stats:** 39 digests · 390 papers archived · last updated 2026-12-03
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
