@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-03
+### 📅 2026-12-04
 
-1. [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456)
-2. [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](https://arxiv.org/abs/2612.02036)
-3. [CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search](https://arxiv.org/abs/2612.02042)
-4. [SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106)
-5. [SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents](https://arxiv.org/abs/2612.02447)
+1. [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](https://arxiv.org/abs/2612.04309)
+2. [Agentic program search for primordial black hole models in single-field inflation](https://arxiv.org/abs/2612.03968)
+3. [SpatialDarwin: Harness Evolution for Spatial Reasoning](https://arxiv.org/abs/2612.04338)
+4. [Reward Optimization Favors Undetected Violations and Motivated Reasoning](https://arxiv.org/abs/2612.04113)
+5. [The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA](https://arxiv.org/abs/2612.03972)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-03.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-03.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-04.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-04.id.md)
 
-**Stats:** 39 digests · 390 papers archived · last updated 2026-12-03
+**Stats:** 40 digests · 400 papers archived · last updated 2026-12-04
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
