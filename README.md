@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-04
+### 📅 2026-12-05
 
-1. [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](https://arxiv.org/abs/2612.04309)
-2. [Agentic program search for primordial black hole models in single-field inflation](https://arxiv.org/abs/2612.03968)
-3. [SpatialDarwin: Harness Evolution for Spatial Reasoning](https://arxiv.org/abs/2612.04338)
-4. [Reward Optimization Favors Undetected Violations and Motivated Reasoning](https://arxiv.org/abs/2612.04113)
-5. [The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on CT-SpatialVQA](https://arxiv.org/abs/2612.03972)
+1. [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141)
+2. [DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation](https://arxiv.org/abs/2612.06105)
+3. [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)
+4. [CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation](https://arxiv.org/abs/2612.05878)
+5. [Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures](https://arxiv.org/abs/2612.05836)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-04.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-04.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-05.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-05.id.md)
 
-**Stats:** 40 digests · 400 papers archived · last updated 2026-12-04
+**Stats:** 41 digests · 410 papers archived · last updated 2026-12-05
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
