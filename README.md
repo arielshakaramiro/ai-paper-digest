@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-05
+### 📅 2026-12-07
 
-1. [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141)
-2. [DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation](https://arxiv.org/abs/2612.06105)
-3. [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)
-4. [CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation](https://arxiv.org/abs/2612.05878)
-5. [Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures](https://arxiv.org/abs/2612.05836)
+1. [UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](https://arxiv.org/abs/2612.07530)
+2. [JoyTwin: Acting While Thinking in Real-Time 3D Games](https://arxiv.org/abs/2612.07498)
+3. [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](https://arxiv.org/abs/2612.07644)
+4. [PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding](https://arxiv.org/abs/2612.07981)
+5. [CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-05.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-05.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-07.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-07.id.md)
 
-**Stats:** 41 digests · 410 papers archived · last updated 2026-12-05
+**Stats:** 42 digests · 420 papers archived · last updated 2026-12-07
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
