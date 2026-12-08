@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-07
+### 📅 2026-12-08
 
-1. [UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](https://arxiv.org/abs/2612.07530)
-2. [JoyTwin: Acting While Thinking in Real-Time 3D Games](https://arxiv.org/abs/2612.07498)
-3. [How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](https://arxiv.org/abs/2612.07644)
-4. [PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding](https://arxiv.org/abs/2612.07981)
-5. [CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890)
+1. [MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](https://arxiv.org/abs/2612.11687)
+2. [Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)
+3. [PartBloom: Structure First, Detail Blooms](https://arxiv.org/abs/2612.11570)
+4. [Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration](https://arxiv.org/abs/2612.11426)
+5. [Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs](https://arxiv.org/abs/2612.11435)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-07.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-07.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-08.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-08.id.md)
 
-**Stats:** 42 digests · 420 papers archived · last updated 2026-12-07
+**Stats:** 43 digests · 430 papers archived · last updated 2026-12-08
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
