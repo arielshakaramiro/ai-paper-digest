@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-08
+### 📅 2026-12-09
 
-1. [MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding](https://arxiv.org/abs/2612.11687)
-2. [Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://arxiv.org/abs/2612.11712)
-3. [PartBloom: Structure First, Detail Blooms](https://arxiv.org/abs/2612.11570)
-4. [Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration](https://arxiv.org/abs/2612.11426)
-5. [Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs](https://arxiv.org/abs/2612.11435)
+1. [Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale](https://arxiv.org/abs/2612.13449)
+2. [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684)
+3. [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](https://arxiv.org/abs/2612.13673)
+4. [Safe Deployment-Time Learning from Untrusted Users](https://arxiv.org/abs/2612.13633)
+5. [GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](https://arxiv.org/abs/2612.13697)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-08.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-08.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-09.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-09.id.md)
 
-**Stats:** 43 digests · 430 papers archived · last updated 2026-12-08
+**Stats:** 44 digests · 440 papers archived · last updated 2026-12-09
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
