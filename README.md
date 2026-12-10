@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-09
+### 📅 2026-12-10
 
-1. [Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale](https://arxiv.org/abs/2612.13449)
-2. [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684)
-3. [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](https://arxiv.org/abs/2612.13673)
-4. [Safe Deployment-Time Learning from Untrusted Users](https://arxiv.org/abs/2612.13633)
-5. [GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](https://arxiv.org/abs/2612.13697)
+1. [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](https://arxiv.org/abs/2612.15411)
+2. [OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs](https://arxiv.org/abs/2612.15217)
+3. [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369)
+4. [Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice](https://arxiv.org/abs/2612.15137)
+5. [Learning to Reason over Long-Horizon Personal Visual Data](https://arxiv.org/abs/2612.15482)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-09.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-09.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-10.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-10.id.md)
 
-**Stats:** 44 digests · 440 papers archived · last updated 2026-12-09
+**Stats:** 45 digests · 450 papers archived · last updated 2026-12-10
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
