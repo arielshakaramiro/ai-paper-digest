@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-10
+### 📅 2026-12-11
 
-1. [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](https://arxiv.org/abs/2612.15411)
-2. [OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs](https://arxiv.org/abs/2612.15217)
-3. [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369)
-4. [Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice](https://arxiv.org/abs/2612.15137)
-5. [Learning to Reason over Long-Horizon Personal Visual Data](https://arxiv.org/abs/2612.15482)
+1. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347)
+2. [FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241)
+3. [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954)
+4. [MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents](https://arxiv.org/abs/2612.17174)
+5. [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-10.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-10.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-11.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-11.id.md)
 
-**Stats:** 45 digests · 450 papers archived · last updated 2026-12-10
+**Stats:** 46 digests · 460 papers archived · last updated 2026-12-11
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
