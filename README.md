@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-11
+### 📅 2026-12-14
 
-1. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347)
-2. [FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning](https://arxiv.org/abs/2612.17241)
-3. [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](https://arxiv.org/abs/2612.16954)
-4. [MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents](https://arxiv.org/abs/2612.17174)
-5. [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979)
+1. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)
+2. [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668)
+3. [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)
+4. [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](https://arxiv.org/abs/2612.18712)
+5. [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-11.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-11.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-14.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-14.id.md)
 
-**Stats:** 46 digests · 460 papers archived · last updated 2026-12-11
+**Stats:** 47 digests · 470 papers archived · last updated 2026-12-14
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
