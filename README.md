@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-14
+### 📅 2026-12-16
 
-1. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)
-2. [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668)
-3. [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)
-4. [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](https://arxiv.org/abs/2612.18712)
-5. [A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026)
+1. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)
+2. [PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs](https://arxiv.org/abs/2612.22794)
+3. [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756)
+4. [Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs](https://arxiv.org/abs/2612.22527)
+5. [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-14.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-14.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-16.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-16.id.md)
 
-**Stats:** 47 digests · 470 papers archived · last updated 2026-12-14
+**Stats:** 48 digests · 480 papers archived · last updated 2026-12-16
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
