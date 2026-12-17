@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-16
+### 📅 2026-12-17
 
-1. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959)
-2. [PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs](https://arxiv.org/abs/2612.22794)
-3. [ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756)
-4. [Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs](https://arxiv.org/abs/2612.22527)
-5. [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](https://arxiv.org/abs/2612.22714)
+1. [Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning](https://arxiv.org/abs/2612.27115)
+2. [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](https://arxiv.org/abs/2612.27086)
+3. [ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning](https://arxiv.org/abs/2612.26870)
+4. [NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex](https://arxiv.org/abs/2612.27110)
+5. [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://arxiv.org/abs/2612.27067)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-16.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-16.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-17.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-17.id.md)
 
-**Stats:** 48 digests · 480 papers archived · last updated 2026-12-16
+**Stats:** 49 digests · 490 papers archived · last updated 2026-12-17
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
