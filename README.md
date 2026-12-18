@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-17
+### 📅 2026-12-18
 
-1. [Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning](https://arxiv.org/abs/2612.27115)
-2. [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](https://arxiv.org/abs/2612.27086)
-3. [ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning](https://arxiv.org/abs/2612.26870)
-4. [NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex](https://arxiv.org/abs/2612.27110)
-5. [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://arxiv.org/abs/2612.27067)
+1. [TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery](https://arxiv.org/abs/2612.29210)
+2. [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125)
+3. [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183)
+4. [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](https://arxiv.org/abs/2612.29131)
+5. [From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents](https://arxiv.org/abs/2612.29081)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-17.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-17.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-18.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-18.id.md)
 
-**Stats:** 49 digests · 490 papers archived · last updated 2026-12-17
+**Stats:** 50 digests · 500 papers archived · last updated 2026-12-18
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
