@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-18
+### 📅 2026-12-21
 
-1. [TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery](https://arxiv.org/abs/2612.29210)
-2. [CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels](https://arxiv.org/abs/2612.29125)
-3. [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183)
-4. [EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis](https://arxiv.org/abs/2612.29131)
-5. [From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents](https://arxiv.org/abs/2612.29081)
+1. [UREA: Read Like a Chemist, Commit Like a Compiler](https://arxiv.org/abs/2612.30952)
+2. [Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation](https://arxiv.org/abs/2612.30830)
+3. [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345)
+4. [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](https://arxiv.org/abs/2612.31221)
+5. [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-18.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-18.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-21.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-21.id.md)
 
-**Stats:** 50 digests · 500 papers archived · last updated 2026-12-18
+**Stats:** 51 digests · 510 papers archived · last updated 2026-12-21
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
