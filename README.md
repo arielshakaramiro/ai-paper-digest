@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-21
+### 📅 2026-12-22
 
-1. [UREA: Read Like a Chemist, Commit Like a Compiler](https://arxiv.org/abs/2612.30952)
-2. [Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation](https://arxiv.org/abs/2612.30830)
-3. [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345)
-4. [jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities](https://arxiv.org/abs/2612.31221)
-5. [AION: Agentic Intent-Driven Orchestration for AI-Native 6G](https://arxiv.org/abs/2612.30927)
+1. [RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis](https://arxiv.org/abs/2612.34423)
+2. [Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction](https://arxiv.org/abs/2612.34602)
+3. [ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education](https://arxiv.org/abs/2612.34804)
+4. [PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use](https://arxiv.org/abs/2612.34765)
+5. [LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation](https://arxiv.org/abs/2612.34691)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-21.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-21.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-22.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-22.id.md)
 
-**Stats:** 51 digests · 510 papers archived · last updated 2026-12-21
+**Stats:** 52 digests · 520 papers archived · last updated 2026-12-22
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
