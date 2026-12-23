@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-22
+### 📅 2026-12-23
 
-1. [RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis](https://arxiv.org/abs/2612.34423)
-2. [Where Medical Responses First Go Wrong: Logic-Threaded Semantic Tree for Hallucination Detection and Correction](https://arxiv.org/abs/2612.34602)
-3. [ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education](https://arxiv.org/abs/2612.34804)
-4. [PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use](https://arxiv.org/abs/2612.34765)
-5. [LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation](https://arxiv.org/abs/2612.34691)
+1. [MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters](https://arxiv.org/abs/2612.37124)
+2. [PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651)
+3. [StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations](https://arxiv.org/abs/2612.37361)
+4. [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)
+5. [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](https://arxiv.org/abs/2612.37436)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-22.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-22.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-23.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-23.id.md)
 
-**Stats:** 52 digests · 520 papers archived · last updated 2026-12-22
+**Stats:** 53 digests · 530 papers archived · last updated 2026-12-23
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
