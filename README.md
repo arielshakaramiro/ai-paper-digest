@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-23
+### 📅 2026-12-24
 
-1. [MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters](https://arxiv.org/abs/2612.37124)
-2. [PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651)
-3. [StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations](https://arxiv.org/abs/2612.37361)
-4. [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)
-5. [AURA: An Autonomous Retouching Agent with Photographic Visual Thinking](https://arxiv.org/abs/2612.37436)
+1. [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625)
+2. [Learning Efficient Linguistic Protocols for Agent Communication](https://arxiv.org/abs/2612.39676)
+3. [A harness for evaluating coding agents that build surrogate models](https://arxiv.org/abs/2612.39727)
+4. [BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning](https://arxiv.org/abs/2612.39217)
+5. [The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains](https://arxiv.org/abs/2612.39507)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-23.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-23.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-24.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-24.id.md)
 
-**Stats:** 53 digests · 530 papers archived · last updated 2026-12-23
+**Stats:** 54 digests · 540 papers archived · last updated 2026-12-24
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
