@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-24
+### 📅 2026-12-25
 
-1. [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625)
-2. [Learning Efficient Linguistic Protocols for Agent Communication](https://arxiv.org/abs/2612.39676)
-3. [A harness for evaluating coding agents that build surrogate models](https://arxiv.org/abs/2612.39727)
-4. [BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning](https://arxiv.org/abs/2612.39217)
-5. [The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains](https://arxiv.org/abs/2612.39507)
+1. [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332)
+2. [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344)
+3. [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040)
+4. [ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation](https://arxiv.org/abs/2612.40959)
+5. [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-24.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-24.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-25.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-25.id.md)
 
-**Stats:** 54 digests · 540 papers archived · last updated 2026-12-24
+**Stats:** 55 digests · 550 papers archived · last updated 2026-12-25
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
