@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-25
+### 📅 2026-12-29
 
-1. [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332)
-2. [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344)
-3. [Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040)
-4. [ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation](https://arxiv.org/abs/2612.40959)
-5. [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](https://arxiv.org/abs/2612.41283)
+1. [Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety](https://arxiv.org/abs/2612.44735)
+2. [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](https://arxiv.org/abs/2612.45092)
+3. [MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation](https://arxiv.org/abs/2612.44844)
+4. [Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair](https://arxiv.org/abs/2612.44815)
+5. [PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents](https://arxiv.org/abs/2612.44715)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-25.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-25.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-29.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-29.id.md)
 
-**Stats:** 55 digests · 550 papers archived · last updated 2026-12-25
+**Stats:** 56 digests · 560 papers archived · last updated 2026-12-29
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
