@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-29
+### 📅 2026-12-30
 
-1. [Agentic Weight Programming: Gradient-Free Fine-Tuning that Learns New Tasks While Preserving Safety](https://arxiv.org/abs/2612.44735)
-2. [FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning](https://arxiv.org/abs/2612.45092)
-3. [MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation](https://arxiv.org/abs/2612.44844)
-4. [Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair](https://arxiv.org/abs/2612.44815)
-5. [PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents](https://arxiv.org/abs/2612.44715)
+1. [A Deep Dive into Privileged Critics for Agentic RL](https://arxiv.org/abs/2612.46772)
+2. [DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models](https://arxiv.org/abs/2612.46665)
+3. [Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](https://arxiv.org/abs/2612.46899)
+4. [AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs](https://arxiv.org/abs/2612.46789)
+5. [REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash](https://arxiv.org/abs/2612.46785)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-29.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-29.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-30.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-30.id.md)
 
-**Stats:** 56 digests · 560 papers archived · last updated 2026-12-29
+**Stats:** 57 digests · 570 papers archived · last updated 2026-12-30
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
