@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-30
+### 📅 2026-12-31
 
-1. [A Deep Dive into Privileged Critics for Agentic RL](https://arxiv.org/abs/2612.46772)
-2. [DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models](https://arxiv.org/abs/2612.46665)
-3. [Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems](https://arxiv.org/abs/2612.46899)
-4. [AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs](https://arxiv.org/abs/2612.46789)
-5. [REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash](https://arxiv.org/abs/2612.46785)
+1. [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](https://arxiv.org/abs/2612.49083)
+2. [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653)
+3. [GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement](https://arxiv.org/abs/2612.48566)
+4. [Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding](https://arxiv.org/abs/2612.48742)
+5. [TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System](https://arxiv.org/abs/2612.48712)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-30.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-30.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-31.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-31.id.md)
 
-**Stats:** 57 digests · 570 papers archived · last updated 2026-12-30
+**Stats:** 58 digests · 580 papers archived · last updated 2026-12-31
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
