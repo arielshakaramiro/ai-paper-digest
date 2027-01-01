@@ -7,17 +7,17 @@ The archive grows into a searchable record of what the field is publishing, plus
 ## Latest digest
 
 <!-- LATEST_DIGEST_START -->
-### 📅 2026-12-31
+### 📅 2027-01-01
 
-1. [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](https://arxiv.org/abs/2612.49083)
-2. [Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision](https://arxiv.org/abs/2612.48653)
-3. [GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement](https://arxiv.org/abs/2612.48566)
-4. [Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding](https://arxiv.org/abs/2612.48742)
-5. [TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System](https://arxiv.org/abs/2612.48712)
+1. [Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks](https://arxiv.org/abs/2612.50677)
+2. [LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees](https://arxiv.org/abs/2612.50728)
+3. [SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](https://arxiv.org/abs/2612.51000)
+4. [Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents](https://arxiv.org/abs/2612.50913)
+5. [What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure](https://arxiv.org/abs/2612.50644)
 
-➡️ 🇬🇧 [Read the full digest](digests/2026/12/2026-12-31.md) · 🇮🇩 [Baca digest lengkap](digests/2026/12/2026-12-31.id.md)
+➡️ 🇬🇧 [Read the full digest](digests/2027/01/2027-01-01.md) · 🇮🇩 [Baca digest lengkap](digests/2027/01/2027-01-01.id.md)
 
-**Stats:** 58 digests · 580 papers archived · last updated 2026-12-31
+**Stats:** 59 digests · 590 papers archived · last updated 2027-01-01
 <!-- LATEST_DIGEST_END -->
 
 ## How it works
